@@ -47,7 +47,3 @@ As imagens da implantação bem-sucedida dos recursos (VM, VNet e SQL Server) es
 
 
 ---
-*Este resumo faz parte do meu portfólio de estudos em Cloud Computing e Sistemas de Informação.*
-
-**Conecte-se comigo:**
-[Seu LinkedIn/Link aqui]
